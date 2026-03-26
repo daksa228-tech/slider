@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'DM Sans 9pt';
+    src: url('fonts/DMSans-9ptRegular.woff2') format('woff2'),
+        url('fonts/DMSans-9ptRegular.woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

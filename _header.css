@@ -1,0 +1,30 @@
+.header {
+    margin-bottom: 120px;
+}
+
+.header__inner {
+    padding-bottom: 24px;
+    color: var(--Main-black);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__list {
+    display: flex;
+    gap: 32px;
+    font-weight: 500;
+}
+
+.header__link {
+    padding: 12px;
+    line-height: 1;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 150%;
+    letter-spacing: 0.03em;
+}
+
+.header__link:hover {
+    opacity: 0.7;
+}

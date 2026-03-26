@@ -1,0 +1,28 @@
+.main {}
+
+.main__inner {
+    color: var(--Main-black);
+}
+
+.main__content {
+    max-width: 1056px;
+    display: flex;
+    gap: 116px;
+    justify-content: space-between;
+}
+
+.main__title {
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 97%;
+    letter-spacing: -0.03em;
+    max-width: 360px;
+}
+
+.main__text {
+    font-size: 32px;
+    max-width: 580px;
+    padding-top: 56px;
+}
+.main__arrow {
+}
